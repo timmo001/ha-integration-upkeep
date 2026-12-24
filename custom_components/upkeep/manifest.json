@@ -20,9 +20,9 @@
   ],
   "quality_scale": "platinum",
   "requirements": [
-    "upkeep-connector==0.98.0"
+    "upkeep-connector==0.100.0"
   ],
-  "version": "0.98.0",
+  "version": "0.100.0",
   "zeroconf": [
     "_upkeep._tcp.local."
   ]
